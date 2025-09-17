@@ -1,0 +1,243 @@
+.container {
+  margin-top: 40px;
+}
+
+.container p {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header h1 {
+  margin-left: 10px;
+}
+
+header img {
+  width: 60px;
+  height: 60px;
+}
+
+.select-ammo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(245, 31, 124);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px;
+  width: 700px;
+  height: fit-content;
+}
+
+.select-ammo img {
+  width: 100px;
+  height: 100px;
+  margin: 20px;
+  cursor: pointer;
+}
+
+.winner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(141, 21, 253);
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px;
+  width: 700px;
+  height: fit-content;
+}
+.winner h2 {
+  padding: 10px;
+}
+
+.winner button {
+  margin-top: 10px;
+  width: 200px;
+  height: 50px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  color: rgb(141, 21, 253);
+  font-weight: 600;
+}
+
+.winner button:hover {
+  background-color: rgb(74, 165, 250);
+  color: #fff;
+}
+
+.result-box {
+  display: none;
+  background-color: rgb(247, 231, 14);
+  color: rgb(245, 31, 124);
+  width: 700px;
+  padding: 8px;
+  border-radius: 5px;
+  margin: auto;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.warning-message {
+  text-align: center;
+  font-weight: bold;
+  color: #ff4444;
+  background-color: #fff0f0;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+  header h1 {
+    margin-left: 10px;
+    font-size: 1.8rem;
+  }
+
+  header img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .warning-message {
+    width: 600px;
+    font-size: 1.3rem;
+    margin: 20px auto;
+  }
+
+  .container p {
+    font-size: 1.3rem;
+  }
+
+  .select-ammo {
+    width: 600px;
+    margin: 20px auto;
+  }
+
+  .select-ammo img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .winner {
+    width: 600px;
+  }
+  .winner h2 {
+    font-size: 1.4rem;
+  }
+
+  .result-box {
+    width: 600px;
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 767px) and (min-width: 480px) {
+  header h1 {
+    margin-left: 10px;
+    font-size: 1.5rem;
+  }
+
+  header img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .warning-message {
+    width: 400px;
+    font-size: 1.2rem;
+    margin: 20px auto;
+  }
+
+  .container p {
+    font-size: 1.3rem;
+  }
+
+  .select-ammo {
+    width: 400px;
+    margin: 20px auto;
+  }
+
+  .select-ammo img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .winner {
+    width: 400px;
+  }
+  .winner h2 {
+    font-size: 1.2rem;
+  }
+
+  .winner button {
+    width: 180px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .result-box {
+    width: 400px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 479px) and (min-width: 320px) {
+  header h1 {
+    margin-left: 10px;
+    font-size: 1.2rem;
+  }
+
+  header img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .warning-message {
+    width: 300px;
+    font-size: 1rem;
+    margin: 10px auto;
+  }
+
+  .container p {
+    font-size: 1.2rem;
+  }
+
+  .select-ammo {
+    width: 300px;
+    margin: 10px auto;
+  }
+
+  .select-ammo img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .winner {
+    width: 300px;
+  }
+  .winner h2 {
+    font-size: 1.1rem;
+  }
+
+  .winner button {
+    width: 170px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  .result-box {
+    width: 300px;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Play | Vs Computer</title>
+    <link
+      rel="icon"
+      href="./public/rock-paper-scissors_6729598.png"
+      type="image/png"
+    />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/play.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <img
+          src="./public/rock-paper-scissors_6729598.png"
+          alt="rock-paper-scissors"
+        />
+        <h1>Rock Paper Scissors</h1>
+      </header>
+      <p>Select your ammo:</p>
+      <div class="select-ammo">
+        <img data-ammo="rock" src="./public/rock_5773204.png" alt="rock" />
+        <img
+          data-ammo="paper"
+          src="./public/document_1427921.png"
+          alt="paper"
+        />
+        <img
+          data-ammo="scissors"
+          src="./public/scissors_195683.png"
+          alt="scissors"
+        />
+      </div>
+      <div class="result-box">
+        <h2></h2>
+      </div>
+      <p>Who is the winner?!</p>
+      <div class="winner">
+        <h2 class="player-score">Your Score :</h2>
+        <h2 class="computer-score">Computer Score :</h2>
+        <button class="reset-button">Reset</button>
+      </div>
+    </div>
+    <script src="./js/vs-computer.js"></script>
+  </body>
+</html>
